@@ -972,3 +972,27 @@
 # -i-odezhdy-po-foto, neyroset-dlya-sostavleniya-plana-trenirovok,
 # kak-ponyat-chto-delo-ne-tvoe, kak-perestat-somnevatsya-v-sebe-i-svoih-
 # -resheniyah, neyroseti-dlya-narezki-video-na-shortsy.
+
+# --- 2 декабря 2026: очередь пуста (435 папок в site/blog/) - темы придуманы заново,
+# сверены с полным списком site/blog/ (включая все "neyroseti-dlya-<профессия>"),
+# дублей не найдено. Баланс: 2 нейросети в жизни/работе (сварщик, пчеловод),
+# 1 блог (мастер хендмейда), 2 своё дело/раскрытие (дело слишком маленькое,
+# готовность к масштабированию) ---
+- [x] Нейросети для сварщика
+- [x] Нейросети для пчеловода
+- [x] Как вести блог мастеру хендмейда с нейросетями
+- [x] Боишься, что твоё дело слишком маленькое
+- [x] Как понять, что твоё дело готово к масштабированию
+# Итоги запуска: системный Pillow снова оказался битым (ImportError _imaging) -
+# исправлено тем же способом: "python3.11 -m pip install --no-cache-dir
+# --target=/usr/local/lib/python3.11/dist-packages Pillow". uniqueness: text.ru
+# вернул None на всех 5 статьях (ключ недоступен/баланс исчерпан, как и в
+# прошлых запусках) - публикация продолжена по правилам. Каждая статья
+# проверялась локальным скриптом (символы, таблица, цитата, faq, слово
+# «просто» по границе слова, длинные тире, длина title/meta/og) до запуска
+# publish.py - REJECTED не возникало. Первые черновики почти всех статей
+# выходили за 5000 символов (5200-7700) и требовали нескольких раундов
+# сокращения текста до публикации. Слуги: neyroseti-dlya-svarshika,
+# neyroseti-dlya-pchelovoda, kak-vesti-blog-mastera-hendmeyda-s-neyrosetyami,
+# boishsya-chto-delo-slishkom-malenkoe,
+# kak-ponyat-chto-delo-gotovo-k-masshtabirovaniyu.
