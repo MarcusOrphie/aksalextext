@@ -996,3 +996,10 @@
 # neyroseti-dlya-pchelovoda, kak-vesti-blog-mastera-hendmeyda-s-neyrosetyami,
 # boishsya-chto-delo-slishkom-malenkoe,
 # kak-ponyat-chto-delo-gotovo-k-masshtabirovaniyu.
+
+# --- Запуск 2026-12-03: спрос через demand.py (wordstat unavailable), баланс 2/2/1 ---
+- [x] Нейросети для сценариста
+- [x] Нейросети для проджект-менеджера
+- [x] Икигай: как найти свое призвание
+- [x] Как найти свои сильные стороны
+- [x] Итоги года в блоге: как закрыть год и спланировать следующий
